@@ -1,4 +1,4 @@
-DESCRIPTION:
+### DESCRIPTION:
 My project is a football application where the football fans around the world can view the games of different leagues such as the English Premier League , La Liga etc. The users can get fixtures of the different teams, leagues. The games can then be reviewed by the critics and they can share their views of the games.Users and critics can follow other users.Unregistered User do not have the privileges following other users or review the games.
  
 ### DOMAIN OBJECTS:
