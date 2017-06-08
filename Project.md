@@ -1,5 +1,5 @@
 ### DESCRIPTION:
-My project is a movie Web application where users can find information such as the latest movies that are released, movie casts,plot summaries and trailers. The registered users can contribute information to the application by reviewing the movies and the critics can also review the reviews that are posted by fellow users. The registered users of the application also have the option of following or unfollowing other users while the unregistered users can only view the application and do not have the privileges of registered users such as writing reviews or following other users. 
+My project is a movie Web application where users can find information such as the latest movies that are released, movie casts,plot summaries and trailers. The registered users can contribute information to the application by reviewing the movies and the critics can also review the reviews that are posted by fellow users. The registered users of the application also have the option of following or unfollowing other users while the unregistered users can only view the application and do not have such privileges. 
 
 ### DOMAIN OBJECTS:
 1. User
