@@ -1,44 +1,46 @@
 ### DESCRIPTION:
-My project is a football application where the football fans around the world can view the games of different leagues such as the English Premier League , La Liga etc. The users can get fixtures of the different teams, leagues and can get information about the games such as the team news,statistics of the games and view the league standings.The games can then be reviewed by the critics and they can share their views of the games.Users and critics can follow other users.Unregistered User do not have the privileges of following other users or review the games.
- 
+My project is a movie Web application where users can find information such as the latest movies that are released, movie casts,plot summaries. The registered users can contribute information to the application by reviewing the movies and the critics can also review the reviews that are posted by fellow users. The registered users of the application also have the option of following or unfollowing other users while the unregistered users can only view the application and do not have the privileges of registered users such as writing reviews or following other users. 
+
 ### DOMAIN OBJECTS:
 1. User
-1. Football Content
-1. Statistics 
-1. Schedules
+1. Movie
+1. Review
 
 ### HUMAN USERS:
-1. Guest User
-1. Football Fans
+1. Movie Fan(Registered User)
 1. Critic
+1. User(Un-registered User)
+1. Admin
 
 ### GOALS:
-1. Guest User:Check scores,team news,fixtures
-1. Football Fans:Check scores,Team news,fixtures,Follow other users,follow favorite teams
-1. Critic:Follows Users,post reviews on matches,review teams,players.
+1. Movie Fan: Can check Movies,Cast and crew and post reviews about the movies and can follow other fans.
+1. Critic: Can follow other Users,post reviews on movies and other user reviews.
+1. Guest User:Can check Movies,Cast and crew and view reviews posted by other users and critics.
 
 ### USER RELATIONSHIP TO OTHER USERS:
-1.Football Fan
-* Follow other fans
-* Follow Critics
+1.Movie Fan
+* Follow/Unfollow other fans
+* Follow/Unfollow Critics
 
 2.Critic
-* Follow Fans
-* Follow other critics and review their content.
+* Follow/Unfollow Fans
+* Follow/Unfollow other critics
+* Review User reviews
 
 ### USER RELATIONSHIP TO DOMAIN OBJECTS:
-1.Football Fan:
+1.Movie Fan:
 * Can view the Match scores
 * Can check the fixture lists
 * Can Follow different team
 
+3.Critic:
+* Can review the matches
+* Can review players
 2.Guest User:
 * Can view the match scores
 * Can check the fixtures
 
-3.Critic:
-* Can review the matches
-* Can review players
+
 
 ### DOMAIN OBJECTS RELATIONSHIP TO OTHER DOMAIN OBJECTS:
 User
