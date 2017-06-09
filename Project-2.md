@@ -1,1 +1,1 @@
-![Class Diagram](gangadhar-jayanth-webdev/public/Project_UML.PNG)
+![UML diagram](https://ibb.co/mfsM8F)
