@@ -1,1 +1,1 @@
-![CLass Diagram](https://flic.kr/p/VBKPF6)
+![UML diagram](https://github.com/jayanthgangadhar/gangadhar-jayanth-webdev/blob/master/public/Project_UML.PNG)
