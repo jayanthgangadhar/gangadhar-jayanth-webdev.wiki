@@ -1,1 +1,1 @@
-![UML diagram](https://ibb.co/mfsM8F)
+![](https://ibb.co/mfsM8F)
