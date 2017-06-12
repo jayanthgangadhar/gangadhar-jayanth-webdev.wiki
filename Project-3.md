@@ -1,0 +1,2 @@
+I have used the movie database(tmdb) api for my project which is hosted on [heroku](jay-webdev.herokuapp.com).
+You can find a Search bar on the index page where you can enter the movie names and it returns a list of results that matches the query. 
